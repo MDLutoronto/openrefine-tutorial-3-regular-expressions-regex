@@ -243,5 +243,5 @@ That’s it for our Regular Expressions activity! You’re now able to perform m
 
 [**OpenRefine Tutorial 4: 311 Calls Activity**](https://mdl.library.utoronto.ca/technology/tutorials/openrefine-tutorial-4-311-calls-activity)
 
-Technique: [Cleaning data](/technique/cleaning-data) \| Tools: [OpenRefine](/tools/openrefine)  
+**Technique:** [Cleaning data](https://mdlutoronto.github.io/tutorials-search/?technique=Cleaning+data) \| **Tools:** [OpenRefine](https://mdlutoronto.github.io/tutorials-search/?tool=OpenRefine)  
 **Date Created:** 2019\-04\-01 **Updated:** 2023\-10\-23
